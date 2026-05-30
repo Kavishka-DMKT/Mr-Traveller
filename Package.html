@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Package</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+   <!-- Fonts  -->
+    <!-- Anton / Work Sans / Space Grotesk -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@300..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  
+    <style>
+      body {
+        background-color: #1A1F24; 
+        color: #F4F4F4; 
+        font-family: 'Work Sans', sans-serif;
+      }
+
+      /* font management */
+      h1, h2, h3, h4, .navbar-brand {
+        font-family: 'Anton', sans-serif;
+        text-transform: uppercase;
+      }
+
+      .btn, .nav-link {
+        font-family: 'Space Grotesk', sans-serif;
+      }
+
+      /* Navbar Styling */
+
+        .navbar-brand { font-size: 28px; }
+        .nav-link {
+            color: #F4F4F4 !important;
+            margin-right: 15px;
+            font-size: 16px;
+        }
+        .nav-link:hover, .nav-link.active {
+            color: #FF5722 !important; 
+        }
+
+        /* Buttons */
+        .btn-orange {
+            background-color: #FF5722; 
+            color: #F4F4F4;
+            border-radius: 4px;
+            padding: 10px 24px;
+            border: none;
+            font-weight: 500;
+            
+        }
+        .btn-orange:hover {
+            background-color: #e04e1d;
+            color: #F4F4F4;
+        } 
+
+
+      /* Packages Hero Section */
+        .package-hero {
+          background-color: #5C6166; 
+          min-height: 40vh;
+          display: flex;
+          padding-top: 1%;
+          align-items: center;
+          padding-bottom: 60px;
+        }
+        .package-hero-title {
+          font-size: 80px;
+          line-height: 1;
+        }
+        .package-hero-title span {
+          color: #FF5722;
+        }
+
+        /* Package Cards */
+      .pkg-card {
+        position: relative;
+        height: 600px; 
+        border-radius: 8px;
+        overflow: hidden;
+        margin-bottom: 30px;
+        border: none;
+      }
+      .pkg-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .pkg-card-content {
+        position: absolute;
+        bottom: 40px;
+        left: 30px;
+        right: 30px;
+      }
+      .pkg-card-title {
+        font-size: 56px;
+        margin-bottom: 15px;
+        line-height: 1;
+      }
+      
+      
+      .btn-sm-orange {
+        background-color: #FF5722;
+        color: #ffffff;
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: 14px;
+        padding: 8px 16px;
+        border-radius: 4px;
+        text-decoration: none;
+        display: inline-block;
+      }
+      .btn-sm-orange:hover {
+        background-color: #e04e1d;
+        color: #ffffff;
+      }   
+
+    /* Footer */
+      footer {
+        background-color: #0d1013;
+        padding: 60px 0;
+        font-size: 14px;
+      }
+      footer .footer-logo { font-size: 24px; }
+      footer a {
+        color: #cccccc;
+        text-decoration: none;
+        font-family: 'Space Grotesk', sans-serif;
+        display: block;
+        margin-bottom: 10px;
+      }
+      footer a:hover { color: #FF5722; }
+    </style>
+  
+  
+  
+  </head>
+    <body>
+    
+      <!-- Navigation Bar -->
+        <nav class="navbar navbar-expand-lg py-3">
+        <div class="container">
+            <a class="navbar-brand text-white">Mr Traveler</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="./Package.html">Packages</a></li>
+                <li class="nav-item"><a class="nav-link" href="./Aboutus.html">About Us</a></li>
+                <li class="nav-item ms-lg-2"><a class="btn btn-orange" href="./Contactus.html">Contact Us</a></li>
+            </ul>
+            </div>
+        </div>
+        </nav>
+
+      <!-- Package Hero Section -->
+        <section class="package-hero">
+          <div class="container">
+            <h1 class="package-hero-title text-white">Expedition<br><span>Packages</span></h1>
+          </div>
+        </section>
+
+        <section class="py-5 my-4">
+          <div class="container">
+            <div class="row">
+              
+              <div class="col-md-4">
+                <div class="pkg-card">
+                  <img src="./Images/Package Liquid Rush.png" alt="Liquid Rush">
+                  <div class="pkg-card-content">
+                    <h3 class="pkg-card-title text-white">Liquid<br>Rush</h3>
+                    <a href="#" class="btn-sm-orange">More Details</a>
+                  </div>
+                </div>
+              </div>
+
+          <div class="col-md-4">
+            <div class="pkg-card">
+              <img src="./Images/Package Cop rest.png" alt="Cop. Reset">
+              <div class="pkg-card-content">
+                <h3 class="pkg-card-title text-white">Cop.<br>Reset</h3>
+                <a href="#" class="btn-sm-orange">More Details</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="pkg-card">
+              <img src="./Images/Packkage budget packer.png" alt="Budget Packer">
+              <div class="pkg-card-content">
+                <h3 class="pkg-card-title text-white">Budget<br>Packer</h3>
+                <a href="#" class="btn-sm-orange">More Details</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="pkg-card">
+              <img src="./Images/Package city Breakeout.png" alt="City Breakout">
+              <div class="pkg-card-content">
+                <h3 class="pkg-card-title text-white">City<br>Breakout</h3>
+                <a href="#" class="btn-sm-orange">More Details</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="pkg-card">
+              <img src="./Images/Package Raw Sri Lanka.png" alt="Raw Sri Lanka">
+              <div class="pkg-card-content">
+                <h3 class="pkg-card-title text-white">Raw Sri<br>Lanka</h3>
+                <a href="#" class="btn-sm-orange">More Details</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="pkg-card">
+              <img src="./Images/Package base camp social.png" alt="Basecamp Social">
+              <div class="pkg-card-content">
+                <h3 class="pkg-card-title text-white">Basecamp<br>Social</h3>
+                <a href="#" class="btn-sm-orange">More Details</a>
+              </div>
+            </div>
+          </div>
+
+        </div> </div> </section>
+
+    <footer>
+      <div class="container">
+        <div class="row">
+          <div class="col-md-8 mb-4 mb-md-0">
+            <h3 class="footer-logo text-white mb-3">Mr Traveller</h3>
+            <p class="slogan" style="max-width: 300px;">Passport to the extreme</p>
+          </div>
+          <div class="col-md-4 text-md-end">
+            <a href="./Package.html" class="text-decoration-none text-white">Packages</a>
+            <a href="./Contactus.html" class="text-decoration-none text-white">Contact Us</a>
+            <a href="./Aboutus.html" class="text-decoration-none text-white">About Us</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
